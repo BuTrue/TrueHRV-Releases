@@ -1,0 +1,95 @@
+name: Bug report
+description: Report a reproducible defect in a TrueHRV public build
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please do **not** attach real subject recordings,
+        identifiers, or unpublished results. Use the built-in demo recording or a
+        synthetic file that reproduces the problem.
+  - type: input
+    id: version
+    attributes:
+      label: TrueHRV version
+      description: From Help → About, or the installer file name.
+      placeholder: 0.1.0 (TrueHRV_0.1.0_x64-setup.exe)
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Output of `winver` (edition, build).
+      placeholder: Windows 11 Pro 24H2 (26100.xxxx)
+    validations:
+      required: true
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Analysis domain
+      options:
+        - ECG / HRV
+        - Respiration
+        - Sleep
+        - Lick / drinking
+        - Multiple domains
+        - Not domain-specific
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: File format involved
+      options:
+        - ADICHT (.adicht)
+        - EDF / BDF
+        - TXT / MKT
+        - DB3 scoring file
+        - Behavior / annotation workbook
+        - .sl project file
+        - No file involved
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps, starting from launching the application.
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. Click ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: Include the exact error text or a screenshot with sensitive content removed.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs (optional)
+      description: Paste the relevant lines from Help → Logs. Remove paths or names you cannot share.
+      render: text
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I reproduced this on the latest published release.
+          required: true
+        - label: I searched existing issues and did not find a duplicate.
+          required: true
+        - label: This report contains no sensitive subject data or credentials.
+          required: true

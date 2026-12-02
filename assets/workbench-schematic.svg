@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="TrueHRV workbench layout schematic">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B1119"/>
+      <stop offset="1" stop-color="#0E1720"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#8B98A9" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="640" fill="url(#bg)"/>
+  <rect width="1200" height="640" fill="url(#grid)"/>
+
+  <g font-family="Segoe UI, Inter, system-ui, sans-serif">
+    <text x="40" y="48" font-size="24" font-weight="700" fill="#E6EDF3">TrueHRV workbench — layout schematic</text>
+    <text x="40" y="74" font-size="14" fill="#6F7F92">Schematic only (not a screenshot). One window: tabs · domain sidebar · multi-channel waveform · results dock · status bar.</text>
+
+    <!-- window -->
+    <rect x="40" y="96" width="1120" height="504" rx="14" fill="#0A0F15" stroke="#26323F"/>
+
+    <!-- top bar -->
+    <rect x="40" y="96" width="1120" height="52" rx="14" fill="#0D1520"/>
+    <rect x="40" y="134" width="1120" height="14" fill="#0D1520"/>
+    <g fill="#1F2B38">
+      <rect x="60" y="112" width="78" height="20" rx="6"/>
+      <rect x="148" y="112" width="78" height="20" rx="6"/>
+      <rect x="236" y="112" width="96" height="20" rx="6"/>
+      <rect x="342" y="112" width="70" height="20" rx="6"/>
+    </g>
+    <rect x="980" y="112" width="60" height="20" rx="6" fill="#123040" stroke="#22D3EE" stroke-opacity="0.4"/>
+    <rect x="1050" y="112" width="90" height="20" rx="6" fill="#16212D"/>
+
+    <!-- file tabs -->
+    <rect x="40" y="148" width="1120" height="36" fill="#0B1219"/>
+    <g>
+      <rect x="56" y="152" width="190" height="28" rx="6" fill="#12202B" stroke="#22D3EE" stroke-opacity="0.45"/>
+      <text x="70" y="171" font-size="12" fill="#BFE9F2">sleep_NO33.edf</text>
+      <rect x="256" y="152" width="180" height="28" rx="6" fill="#111A24"/>
+      <text x="270" y="171" font-size="12" fill="#8B98A9">respi_10-8-9.txt</text>
+      <rect x="446" y="152" width="160" height="28" rx="6" fill="#111A24"/>
+      <text x="460" y="171" font-size="12" fill="#8B98A9">hrv_SDR9.adicht</text>
+    </g>
+
+    <!-- sidebar -->
+    <rect x="40" y="184" width="260" height="356" fill="#0C141C"/>
+    <g font-size="12">
+      <text x="60" y="212" font-size="11" font-weight="700" fill="#6F7F92" letter-spacing="1">DATA</text>
+      <rect x="56" y="224" width="228" height="34" rx="7" fill="#101B25" stroke="#1E2A36"/>
+      <text x="68" y="245" fill="#B7C4D2">Sleep · 2 channels · 400 Hz</text>
+
+      <text x="60" y="284" font-size="11" font-weight="700" fill="#6F7F92" letter-spacing="1">ANALYSIS</text>
+      <rect x="56" y="296" width="228" height="30" rx="7" fill="#101B25"/>
+      <text x="68" y="315" fill="#8B98A9">Epoch 4 s</text>
+      <rect x="56" y="334" width="228" height="30" rx="7" fill="#101B25"/>
+      <text x="68" y="353" fill="#8B98A9">Model · auto staging</text>
+      <rect x="56" y="372" width="228" height="30" rx="7" fill="#101B25"/>
+      <text x="68" y="391" fill="#8B98A9">Thresholds · wake/nrem/rem</text>
+
+      <text x="60" y="430" font-size="11" font-weight="700" fill="#6F7F92" letter-spacing="1">RESULTS</text>
+      <rect x="56" y="442" width="112" height="26" rx="6" fill="#102018" stroke="#34D399" stroke-opacity="0.4"/>
+      <text x="72" y="459" fill="#86EFC6">Wake 33.8%</text>
+      <rect x="172" y="442" width="112" height="26" rx="6" fill="#151B2B" stroke="#A78BFA" stroke-opacity="0.4"/>
+      <text x="196" y="459" fill="#CBB9FF">NREM 41.2%</text>
+      <rect x="56" y="474" width="228" height="26" rx="6" fill="#151B2B" stroke="#A78BFA" stroke-opacity="0.3"/>
+      <text x="72" y="491" fill="#CBB9FF">REM 19.4% · transitions 13</text>
+
+      <rect x="56" y="512" width="228" height="16" rx="5" fill="#123040" stroke="#22D3EE" stroke-opacity="0.35"/>
+      <text x="150" y="540" fill="#7DE8F7" font-size="12">Run analysis</text>
+    </g>
+
+    <!-- waveform area -->
+    <rect x="300" y="184" width="860" height="356" fill="#090E14"/>
+    <!-- channel 1 -->
+    <rect x="300" y="184" width="860" height="176" fill="#0A1017"/>
+    <text x="316" y="208" font-size="12" fill="#8B98A9">EEG</text>
+    <text x="316" y="226" font-size="10" fill="#4A5A6C">µV</text>
+    <path d="M330 290 q18 -34 36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0" fill="none" stroke="#22D3EE" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- channel 2 -->
+    <line x1="300" y1="360" x2="1160" y2="360" stroke="#1E2A36" stroke-width="1"/>
+    <rect x="300" y="361" width="860" height="179" fill="#0A1017"/>
+    <text x="316" y="386" font-size="12" fill="#8B98A9">EMG</text>
+    <text x="316" y="404" font-size="10" fill="#4A5A6C">µV</text>
+    <path d="M330 470 h18 l6 -14 7 28 6 -38 7 46 6 -30 5 18 6 -8 h14 l5 -10 6 20 7 -28 6 34 7 -24 6 14 5 -6 h18 l6 -12 6 24 7 -32 6 38 6 -26 5 16 6 -8 h16 l6 -10 6 18 7 -26 6 30 6 -18 5 12 6 -6 h20 l6 -12 6 22 7 -30 6 36 6 -24 5 14 6 -8 h16" fill="none" stroke="#34D399" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- hypnogram strip -->
+    <rect x="300" y="540" width="860" height="0" fill="none"/>
+    <g>
+      <rect x="300" y="520" width="860" height="20" fill="#0B1219"/>
+      <rect x="306" y="524" width="52" height="12" rx="2" fill="#F59E0B" fill-opacity="0.8"/>
+      <rect x="360" y="524" width="70" height="12" rx="2" fill="#3B82F6" fill-opacity="0.8"/>
+      <rect x="432" y="524" width="46" height="12" rx="2" fill="#EC4899" fill-opacity="0.8"/>
+      <rect x="480" y="524" width="80" height="12" rx="2" fill="#3B82F6" fill-opacity="0.8"/>
+      <rect x="562" y="524" width="40" height="12" rx="2" fill="#F59E0B" fill-opacity="0.8"/>
+      <rect x="604" y="524" width="64" height="12" rx="2" fill="#3B82F6" fill-opacity="0.8"/>
+      <rect x="670" y="524" width="48" height="12" rx="2" fill="#EC4899" fill-opacity="0.8"/>
+      <rect x="720" y="524" width="90" height="12" rx="2" fill="#3B82F6" fill-opacity="0.8"/>
+      <rect x="812" y="524" width="30" height="12" rx="2" fill="#F59E0B" fill-opacity="0.8"/>
+      <rect x="844" y="524" width="72" height="12" rx="2" fill="#3B82F6" fill-opacity="0.8"/>
+      <rect x="918" y="524" width="44" height="12" rx="2" fill="#EC4899" fill-opacity="0.8"/>
+      <rect x="964" y="524" width="60" height="12" rx="2" fill="#3B82F6" fill-opacity="0.8"/>
+      <rect x="1026" y="524" width="34" height="12" rx="2" fill="#F59E0B" fill-opacity="0.8"/>
+      <rect x="1062" y="524" width="92" height="12" rx="2" fill="#3B82F6" fill-opacity="0.8"/>
+    </g>
+    <text x="316" y="514" font-size="10" fill="#4A5A6C">hypnogram</text>
+
+    <!-- status bar -->
+    <rect x="40" y="568" width="1120" height="32" rx="0" fill="#0D1520"/>
+    <rect x="40" y="600" width="1120" height="0" fill="#0D1520"/>
+    <g font-size="11" fill="#6F7F92">
+      <text x="60" y="589">Ready · local processing</text>
+      <text x="760" y="589">24 h 20 m · 400 Hz · 2 ch</text>
+      <text x="1010" y="589">Memory 1.04 GB</text>
+    </g>
+    <rect x="1020" y="572" width="120" height="24" rx="7" fill="#102018" stroke="#34D399" stroke-opacity="0.35"/>
+    <text x="1042" y="588" font-size="11" fill="#86EFC6">Analyzed</text>
+  </g>
+</svg>

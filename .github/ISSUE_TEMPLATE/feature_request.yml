@@ -1,0 +1,57 @@
+name: Feature request
+description: Propose a capability or workflow improvement
+title: "[Feature]: "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the research problem first, then the proposed behavior. If the
+        request maps to a published paper or an established tool, link it.
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Analysis domain
+      options:
+        - ECG / HRV
+        - Respiration
+        - Sleep
+        - Lick / drinking
+        - Cross-domain / UI
+        - Export / interoperability
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What are you unable to do today, and why does it matter?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: What should the software do? Include units, defaults, and edge cases if they matter.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Current workarounds, other software, or manual steps.
+  - type: textarea
+    id: references
+    attributes:
+      label: References (optional)
+      description: Papers, documentation, screenshots from other tools, sample expected output.
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and discussions and did not find a duplicate.
+          required: true
+        - label: This proposal contains no sensitive subject data or credentials.
+          required: true

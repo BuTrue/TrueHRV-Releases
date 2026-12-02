@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions & workflows
+    url: https://github.com/BuTrue/TrueHRV-Releases/discussions
+    about: Ask usage questions, share workflows, or discuss an idea before filing an issue.
+  - name: Security report
+    url: https://github.com/BuTrue/TrueHRV-Releases/security/advisories/new
+    about: Report vulnerabilities privately. Do not open a public issue.
+  - name: Download the latest build
+    url: https://github.com/BuTrue/TrueHRV-Releases/releases
+    about: Installers and portable builds are published on the Releases page.

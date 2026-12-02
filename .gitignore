@@ -1,0 +1,22 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Release staging (binaries are attached to releases, never committed)
+dist/
+release/
+*.exe
+*.msi
+*.msix
+*.zip
+*.7z
+*.dmg
+*.AppImage
+*.sha256
+SHA256SUMS.txt
+
+# Logs and local artifacts
+*.log
+*.tmp
+.tmp/
